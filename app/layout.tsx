@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next"
 import type { Metadata } from 'next'
 import { Anton, Inter } from 'next/font/google'
 import { content } from '@/lib/content'
@@ -23,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en" className={`${inter.variable} ${anton.variable}`} suppressHydrationWarning>
       <head />
-      <body>{children}</body>
+      <body>{children} <Analytics /> </body>
     </html>
   )
 }
