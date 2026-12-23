@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ravi-portfolio-two-sigma.vercel.app/">🌍 Live Portfolio</a> •
+  <a href="https://porfoliorx.vercel.app/">🌍 Live Portfolio</a> •
   <a href="https://github.com/RAVIxTREME">GitHub</a> •
   <a href="https://www.linkedin.com/in/ravi-bhosale-a6291a393">LinkedIn</a>
 </p>
