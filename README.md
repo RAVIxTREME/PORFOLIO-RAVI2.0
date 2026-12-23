@@ -1,310 +1,287 @@
+# 🌐 Ravi Bhosale — Developer Portfolio
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16.4-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 16.4" />
-  <img src="https://img.shields.io/badge/React-19.2-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19.2" />
-  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 5" />
-  <img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Deployed on Vercel" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge" alt="All Rights Reserved" /></a>
-</p>
- 
-<h1 align="center">🌐 Ravi Bhosale — Developer Portfolio</h1>
- 
-<p align="center">
-  <strong>A creative digital space where engineering meets design.</strong>
+  <strong>Think. Design. Build. Ship.</strong>
   <br />
-  An interactive developer portfolio showcasing my projects, technical interests, education, and journey in technology.
+  A creative digital space where engineering meets design.
 </p>
- 
+
 <p align="center">
   <a href="https://ravi-portfolio-two-sigma.vercel.app/">🌍 Live Portfolio</a> •
-  <a href="https://github.com/RAVIxTREME">GitHub</a> •
-  <a href="https://www.linkedin.com/in/ravi-bhosale-a6291a393">LinkedIn</a> •
-  <a href="https://leetcode.com/u/YpcNNHCeup/">LeetCode</a>
+  <a href="https://github.com/RAVIxTREME">💻 GitHub</a> •
+  <a href="https://www.linkedin.com/in/ravi-bhosale-a6291a393">🔗 LinkedIn</a> •
+  <a href="https://leetcode.com/u/YpcNNHCeup/">⚡ LeetCode</a>
 </p>
- 
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-16.4.3-black?style=for-the-badge&logo=next.js" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-19.2.8-20232A?style=for-the-badge&logo=react" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Deployed_on-Vercel-black?style=for-the-badge&logo=vercel" alt="Vercel" />
+</p>
+
 ---
- 
-## 📑 Table of Contents
- 
+
+## 📌 Table of Contents
+
 - [About the Project](#-about-the-project)
 - [Features](#-features)
-- [Tech Stack](#%EF%B8%8F-tech-stack)
+- [Tech Stack](#-tech-stack)
 - [Project Structure](#-project-structure)
-- [Getting Started](#%EF%B8%8F-getting-started)
+- [Getting Started](#-getting-started)
 - [Environment Variables](#-environment-variables)
-- [Résumé Generation](#-résumé-generation)
+- [Resume Generation](#-resume-generation)
 - [Available Scripts](#-available-scripts)
 - [Deployment](#-deployment)
 - [About Me](#-about-me)
-- [Connect With Me](#-connect-with-me)
 - [License](#-license)
- 
+
 ---
- 
-## ✨ About the Project
- 
-**Ravi Bhosale — Developer Portfolio** is my personal website, built to present my work, technical skills, projects, education, and continuous learning journey.
- 
-It's built with **Next.js, React, and TypeScript**, and combines a modern visual experience with interactive components, custom animations, dynamic content, and responsive layouts. Its defining element is an animated **day-to-night hero** that transforms as visitors scroll.
- 
-The portfolio also integrates GitHub activity, interactive project presentations, a custom terminal interface, and a dynamically generated résumé.
- 
-<!-- Add a screenshot or GIF here once available, e.g. ![Hero section](public/screenshots/hero.png) -->
- 
-## 🚀 Features
- 
-**Experience & Design**
-- **Animated Sky Hero:** Day-to-night transition featuring the sun, moon, stars, clouds, and mountains.
-- **Responsive Design:** Layouts optimized for desktop, tablet, and mobile.
-- **Dark & Light Themes:** Switch between visual themes with the theme toggle.
-- **Smooth Animations:** Scroll-based transitions and interactive visual elements.
-- **Command Palette:** Navigate the site quickly with `Ctrl + K` or `⌘ + K`.
-- **Interactive Terminal:** Explore portfolio information through terminal-style commands.
- 
-**Content & Projects**
-- **Technology Stack:** Interactive grid of development tools and technologies.
-- **Project Showcase:** Draggable poster cards with flip interactions and project details.
-- **Experience Timeline:** Dedicated section for experience and professional development.
-- **Certificates:** Gallery of completed courses and certifications.
- 
-**Live Data**
-- **GitHub Contribution Graph:** Visual representation of recent GitHub activity.
-- **Live GitHub Activity:** Recently updated repositories, pulled from the GitHub REST API.
- 
-**Résumé & Contact**
-- **Dynamic Résumé Page:** Dedicated résumé interface with a downloadable PDF.
-- **Automated Résumé Parsing:** Extracts information from the résumé PDF and generates structured JSON.
-- **Contact Integration:** Quick access to email, GitHub, LinkedIn, and LeetCode.
- 
+
+## 🚀 About the Project
+
+This is my personal developer portfolio, built to showcase my technical journey, projects, skills, experience, and certifications.
+
+The portfolio combines modern web technologies with interactive design elements to create a responsive and engaging experience.
+
+It is more than a collection of projects — it represents my learning journey, creativity, and passion for building technology.
+
+## ✨ Features
+
+### 🎨 Interface & Experience
+- Animated day-to-night hero section.
+- Responsive layout for desktop, tablet, and mobile.
+- Dark and light theme support.
+- Smooth transitions and reveal animations.
+- Interactive navigation and live clock.
+- Custom visual elements and ambient effects.
+
+### 🧩 Interactive Components
+- Command palette with `Ctrl + K` / `⌘ + K` shortcut.
+- Interactive terminal experience.
+- Technology stack showcase.
+- Draggable and interactive project cards.
+- Experience timeline.
+- Certificate gallery.
+
+### 🔗 GitHub Integration
+- GitHub contribution graph.
+- Recently updated repositories.
+- GitHub data integration using the GitHub REST API.
+
+### 📄 Resume & Contact
+- Dedicated resume page.
+- Dynamic resume PDF download.
+- PDF parsing and structured JSON generation.
+- Contact and social profile links.
+
 ## 🛠️ Tech Stack
- 
-| Category | Technologies |
+
+| Technology | Purpose |
 |---|---|
-| Framework | Next.js 16.4 |
-| Frontend | React 19.2 |
-| Languages | TypeScript 5, JavaScript |
-| Styling | CSS3 |
-| Icons | Simple Icons |
-| Data Integration | GitHub REST API |
-| PDF Processing | PDF.js (`pdfjs-dist`) |
-| Analytics | Vercel Analytics |
-| Code Quality | ESLint 9 |
-| Deployment | Vercel |
-| Version Control | Git & GitHub |
- 
+| Next.js 16 | React framework |
+| React 19 | UI development |
+| TypeScript | Type-safe development |
+| JavaScript | Application logic |
+| CSS3 | Styling and animations |
+| Simple Icons | Technology brand icons |
+| GitHub REST API | GitHub data integration |
+| PDF.js | Resume PDF parsing |
+| Vercel Analytics | Website analytics |
+| ESLint 9 | Code quality |
+| Vercel | Deployment platform |
+| Git & GitHub | Version control |
+
 ## 📂 Project Structure
- 
+
 ```text
 PORTFOLIO-RAVI/
 │
-├── .github/                   # GitHub configuration (FUNDING.yml)
+├── .github/
+│   └── FUNDING.yml
+│
 ├── app/
-│   ├── resume/                # Résumé route
-│   ├── globals.css            # Global styles
-│   ├── layout.tsx             # Root layout, theme setup, and Analytics
-│   ├── page.tsx               # Home page
-│   ├── icon.png               # Site favicon
-│   └── apple-icon.png         # Apple touch icon
+│   ├── resume/
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── icon.png
+│   └── apple-icon.png
 │
 ├── components/
-│   ├── Avatar.tsx             # Profile avatar
-│   ├── CaseStudy.tsx          # Project case study view
-│   ├── Certificates.tsx       # Certificates section
-│   ├── CertificateGallery.tsx # Certificate gallery
-│   ├── CommandPalette.tsx     # Ctrl/⌘ + K navigation
-│   ├── Connect.tsx            # Contact links
-│   ├── ContactReveal.tsx      # Contact details reveal
-│   ├── DragChip.tsx           # Draggable chip element
-│   ├── Eyes.tsx               # Animated eyes element
-│   ├── GithubGraph.tsx        # GitHub contribution graph
-│   ├── Globe.tsx              # Globe visual
-│   ├── IdCard.tsx             # ID card element
-│   ├── LiveClock.tsx          # Live clock
-│   ├── Nav.tsx                # Site navigation
-│   ├── PosterCard.tsx         # Draggable project posters
-│   ├── Reveals.tsx            # Scroll reveal animations
-│   ├── RightNow.tsx           # "Right now" status card
-│   ├── Robot.tsx              # Robot illustration
-│   ├── ResumeDoc.tsx          # Résumé renderer
-│   ├── ResumeFit.tsx          # Résumé layout fitting
-│   ├── Services.tsx           # Services section
-│   ├── SkyAmbient.tsx         # Ambient sky effects
-│   ├── SkyHero.tsx            # Day-to-night hero
-│   ├── StackBento.tsx         # Technology stack grid
-│   ├── ThemeToggle.tsx        # Dark/light toggle
-│   ├── Timeline.tsx           # Experience timeline
-│   ├── TimelineProgress.tsx   # Timeline progress indicator
-│   └── icons.tsx              # Shared icon components
+│   ├── Avatar.tsx
+│   ├── CaseStudy.tsx
+│   ├── CertificateGallery.tsx
+│   ├── Certificates.tsx
+│   ├── CommandPalette.tsx
+│   ├── Connect.tsx
+│   ├── ContactReveal.tsx
+│   ├── DragChip.tsx
+│   ├── Eyes.tsx
+│   ├── GithubGraph.tsx
+│   ├── Globe.tsx
+│   ├── IdCard.tsx
+│   ├── LiveClock.tsx
+│   ├── Nav.tsx
+│   ├── PosterCard.tsx
+│   ├── ResumeDoc.tsx
+│   ├── ResumeFit.tsx
+│   ├── Reveals.tsx
+│   ├── RightNow.tsx
+│   ├── Robot.tsx
+│   ├── Services.tsx
+│   ├── SkyAmbient.tsx
+│   ├── SkyHero.tsx
+│   ├── StackBento.tsx
+│   ├── ThemeToggle.tsx
+│   ├── Timeline.tsx
+│   ├── TimelineProgress.tsx
+│   └── icons.tsx
 │
-├── docs/                      # Project documentation
-│
+├── docs/
 ├── lib/
-│   ├── content.ts             # Portfolio text and content
-│   ├── github.ts              # GitHub API helpers
-│   ├── resume.ts              # Résumé data helpers
-│   └── resume.generated.json  # Generated from the résumé PDF
+│   ├── content.ts
+│   ├── github.ts
+│   ├── resume.ts
+│   └── resume.generated.json
 │
-├── public/                    # Static assets (logos, résumé PDF)
+├── public/
 │
 ├── scripts/
-│   └── parse-resume.mjs       # Parses the résumé PDF into JSON
+│   └── parse-resume.mjs
 │
 ├── .gitignore
 ├── LICENSE
 ├── README.md
 ├── SECURITY.md
 ├── eslint.config.mjs
-├── make_thumbs.py
 ├── next.config.ts
 ├── package.json
 ├── package-lock.json
 └── tsconfig.json
 ```
- 
+
 ## ⚙️ Getting Started
- 
-### Prerequisites
- 
-- [Node.js](https://nodejs.org/) (a current LTS version that supports Next.js 16)
-- npm (included with Node.js)
-- [Git](https://git-scm.com/)
- 
-### 1. Clone the Repository
- 
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
 ```bash
 git clone https://github.com/RAVIxTREME/PORTFOLIO-RAVI.git
 ```
- 
-### 2. Navigate to the Project
- 
+
+### 2. Navigate to the project
+
 ```bash
 cd PORTFOLIO-RAVI
 ```
- 
-### 3. Install Dependencies
- 
+
+### 3. Install dependencies
+
 ```bash
 npm install
 ```
- 
-### 4. Run the Development Server
- 
+
+### 4. Start the development server
+
 ```bash
 npm run dev
 ```
- 
-Open [http://localhost:3000](http://localhost:3000) in your browser. Changes reload automatically.
- 
-## 🔑 Environment Variables
- 
-The portfolio retrieves public GitHub information without an authentication token.
- 
-For higher GitHub API rate limits, you can optionally configure a personal access token. Create a `.env.local` file in the project root:
- 
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 🔐 Environment Variables
+
+The project supports an optional GitHub personal access token to increase the GitHub API rate limit.
+
+Create a `.env.local` file in the root directory:
+
 ```env
-GITHUB_TOKEN=your_github_personal_access_token
+GITHUB_TOKEN=your_github_token
 ```
- 
-**Security notes:**
-- Never commit your actual token. `.env.local` should stay listed in `.gitignore`.
-- Keep environment variables private.
-- Use a token with only the permissions it needs.
- 
-## 📄 Résumé Generation
- 
-The project includes a custom résumé processing workflow. It uses **PDF.js** to extract information from a résumé PDF and generate structured JSON data for the portfolio.
- 
-```text
-Résumé PDF → PDF.js → Text Extraction → Structured Data → resume.generated.json → Résumé Components
+
+Keep your token private. Never commit `.env.local` or expose your token in client-side code.
+
+## 📄 Resume Generation
+
+The project includes a resume parsing utility.
+
+The script:
+
+1. Finds the newest PDF file in the `public/` directory.
+2. Extracts text using PDF.js.
+3. Generates structured resume data.
+4. Writes the generated data to `lib/resume.generated.json`.
+
+Run the parser:
+
+```bash
+npm run resume
 ```
- 
-To update the résumé:
- 
-1. Replace the résumé PDF in the `public/` directory.
-2. Regenerate the data:
- 
-   ```bash
-   npm run resume
-   ```
- 
-3. The generated data is saved to `lib/resume.generated.json`.
- 
-Keep both the résumé PDF and the generated JSON in the repository so the résumé page stays in sync.
- 
-## 📦 Available Scripts
- 
+
+If parsing fails, the script is designed to preserve the previously generated JSON and display a warning.
+
+## 📜 Available Scripts
+
 | Command | Description |
 |---|---|
-| `npm run dev` | Start the development server |
-| `npm run build` | Create an optimized production build |
-| `npm run start` | Start the production server |
-| `npm run lint` | Run ESLint |
-| `npm run resume` | Generate résumé JSON from the PDF |
- 
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates a production build |
+| `npm run start` | Starts the production server |
+| `npm run lint` | Runs ESLint checks |
+| `npm run resume` | Generates structured resume data |
+
 ## 🌍 Deployment
- 
-The portfolio is deployed on **Vercel**.
- 
-To deploy your own version:
- 
-1. Fork this repository.
-2. Import it into [Vercel](https://vercel.com/). Vercel detects Next.js automatically.
-3. Add any required environment variables, such as `GITHUB_TOKEN`.
-4. Deploy the project.
- 
-For more details, see the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying).
- 
+
+The portfolio is deployed on Vercel.
+
+**Live Website:** [ravi-portfolio-two-sigma.vercel.app](https://ravi-portfolio-two-sigma.vercel.app/)
+
+For deployment or reuse of the source code, please follow the permissions stated in the repository's license.
+
 ## 👨‍💻 About Me
- 
-Hi! I'm **Ravi Bhosale**, an aspiring AI Engineer and software developer from Maharashtra, India.
- 
-I'm currently pursuing a **Diploma in Artificial Intelligence & Machine Learning**, with a strong interest in:
- 
-- Python Programming
-- Artificial Intelligence & Machine Learning
-- Full-Stack Development
-- React and Next.js
-- Django and MySQL
-- Software Engineering
-- Programming Language Development
- 
-One of my ongoing projects is **Ravix**, a statically typed, interpreted programming language developed in Python.
- 
-My goal is to combine software engineering, problem-solving, and artificial intelligence to build useful and meaningful technology.
- 
-## 🔗 Connect With Me
- 
-<p align="center">
-  <a href="https://ravi-portfolio-two-sigma.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/RAVIxTREME">
-    <img src="https://img.shields.io/badge/GitHub-RAVIxTREME-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/ravi-bhosale-a6291a393">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/YpcNNHCeup/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
+
+Hi! I'm **Ravi Bhosale**, an aspiring AI Engineer from Maharashtra, India.
+
+I'm currently pursuing a Diploma in Artificial Intelligence & Machine Learning and exploring the intersection of software development and artificial intelligence.
+
+### Interests
+- Python and programming.
+- Artificial Intelligence and Machine Learning.
+- Full-stack web development.
+- React and Next.js.
+- Django and MySQL.
+- Building practical projects and experimenting with new technologies.
+
+### Current Focus
+
+- Strengthening my Python and AI/ML foundations.
+- Developing practical software projects.
+- Exploring full-stack development.
+- Improving problem-solving and development skills.
+
+### Connect With Me
+
+<p>
+  <a href="https://github.com/RAVIxTREME">GitHub</a> •
+  <a href="https://www.linkedin.com/in/ravi-bhosale-a6291a393">LinkedIn</a> •
+  <a href="https://leetcode.com/u/YpcNNHCeup/">LeetCode</a> •
+  <a href="https://ravi-portfolio-two-sigma.vercel.app/">Portfolio</a>
 </p>
- 
-<p align="center">
-  📧 <a href="mailto:ravixtreme.dev@proton.me">ravixtreme.dev@proton.me</a>
-</p>
- 
+
+📧 **Email:** ravixtreme.dev@proton.me
+
 ## 📜 License
- 
-This project is licensed under an **All Rights Reserved** license. Copyright © 2026 Ravi Bhosale. See the [LICENSE](LICENSE) file for details.
- 
-If you find this project interesting, consider giving it a ⭐ on GitHub. Your support and feedback are always appreciated!
- 
+
+Copyright © 2026 Ravi Bhosale.
+
+This project is protected under the **All Rights Reserved** license. Please read the [LICENSE](LICENSE) file before copying, modifying, distributing, or reusing any part of this project.
+
 ---
- 
+
 <p align="center">
-  <strong>Think. Design. Build. Ship.</strong>
-  <br /><br />
-  Crafted with ❤️ by <strong>Ravi Bhosale</strong>
+  <strong>Building with Python, exploring AI, and turning ideas into reality.</strong>
   <br />
-  <sub>Building today. Engineering tomorrow.</sub>
+  <sub>Still learning after dark. 🌙</sub>
 </p>
- 
