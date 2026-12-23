@@ -37,13 +37,8 @@ const certificates: Certificate[] = [
     title: "Python for Beginners",
     provider: "Simplilearn",
     date: "December 2026",
-<<<<<<< HEAD
     image: "/certificates/python.png",
     pdf: "/certificates/python.pdf",
-=======
-    image: "/certificates/puthon.png",
-    pdf: "/certificates/puthon.pdf",
->>>>>>> main
     verify:"https://simpli-web.app.link/e/vcTkf7xSM8b",
   },
   {
@@ -65,13 +60,8 @@ const certificates: Certificate[] = [
     title: "Web Development Fundamentals",
     provider: "IBM SkillsBuild",
     date: "December 2026",
-<<<<<<< HEAD
     image: "/certificates/ibm-web-dev.png",
     pdf: "/certificates/ibm-web-dev.pdf",
-=======
-    image: "/certificates/ibm_web_dev.png",
-    pdf: "/certificates/ibm_web_dev.pdf",
->>>>>>> main
     verify: "https://www.credly.com/badges/6a8dc63d-5ef0-47bf-8389-861998c885a5",
   },
   {
@@ -108,13 +98,8 @@ const certificates: Certificate[] = [
     title: "Artificial Intelligence Fundamentals",
     provider: "IBM SkillsBuild",
     date: "December 2026",
-<<<<<<< HEAD
     image: "/certificates/ibm-ai-fundamentals.png",
     pdf: "/certificates/ibm-ai-fundamentals.pdf",
-=======
-    image: "/certificates/ibm_ai_fundamentals.png",
-    pdf: "/certificates/ibm_ai_fundamentals.pdf",
->>>>>>> main
     verify: "https://www.credly.com/badges/c00ee7ae-12cd-4364-851b-3a100c2ffc3e",
   },
 ];
