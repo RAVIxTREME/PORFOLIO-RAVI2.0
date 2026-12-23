@@ -102,13 +102,13 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/RAVIxTREME/PORFOLIO-RAVI.git
+git clone https://github.com/RAVIxTREME/PORTFOLIO-RAVI.git
 ```
 
 ### 2. Navigate to the Project
 
 ```bash
-cd PORFOLIO-RAVI
+cd PORTFOLIO-RAVI
 ```
 
 ### 3. Install Dependencies
